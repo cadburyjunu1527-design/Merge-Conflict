@@ -1,2 +1,8 @@
 Hello
+<<<<<<< HEAD
 edit final in master
+=======
+bye modified in feature-1a
+bye
+>>>>>>> feature-1a
+final after merge conflict
