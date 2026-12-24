@@ -1,2 +1,7 @@
 Hello
+<<<<<<< HEAD
 Hii
+=======
+tata bye modified in feature 2
+>>>>>>> feature-2
+Final after merge conflict
