@@ -1,4 +1,9 @@
 Hello
+<<<<<<< HEAD
 
 Edited final in master
 Final
+=======
+tata bye modified in feature 2
+>>>>>>> feature-2
+Final after merge conflict
